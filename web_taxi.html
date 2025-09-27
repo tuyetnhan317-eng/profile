@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch Vụ Taxi</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background-color: #111;
+        }
+
+        header img {
+            width: 60px;
+            height: 60px;
+        }
+
+        header h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f0a500;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #222;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            padding: 15px 30px;
+            font-size: 16px;
+            background-color: #f0a500;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: #111;
+        }
+
+        .hero button:hover {
+            background-color: #d18e00;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://cdn-icons-png.flaticon.com/512/743/743131.png" alt="Logo Taxi">
+        <h1>Dịch Vụ Taxi Minh Hoàng</h1>
+        <nav>
+            <a href="#lienhe">Liên Hệ</a>
+            <a href="#datxe">Đặt Xe</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Taxi nhanh chóng – An toàn – Tiện lợi</h2>
+        <p>Đặt xe ngay hôm nay để trải nghiệm dịch vụ taxi chuyên nghiệp, giá cả hợp lý.</p>
+        <button onclick="window.location.href='#datxe'">Đặt Xe Ngay</button>
+    </section>
+
+    <section id="datxe" style="padding:50px; text-align:center;">
+        <h2>Đặt Xe</h2>
+        <form style="max-width:400px; margin: auto; display:flex; flex-direction:column;">
+            <input type="text" placeholder="Họ và tên" required style="margin-bottom:10px; padding:10px;">
+            <input type="text" placeholder="Số điện thoại" required style="margin-bottom:10px; padding:10px;">
+            <input type="text" placeholder="Địa chỉ đón" required style="margin-bottom:10px; padding:10px;">
+            <input type="text" placeholder="Địa chỉ đến" required style="margin-bottom:10px; padding:10px;">
+            <button type="submit" style="padding:10px; background-color:#f0a500; border:none; color:#111; cursor:pointer;">Gửi Yêu Cầu</button>
+        </form>
+    </section>
+
+    <section id="lienhe" style="padding:50px; text-align:center; background-color:#222;">
+        <h2>Liên Hệ</h2>
+        <p>Điện thoại: 0900 123 456</p>
+        <p>Email: contact@taximinhhoang.vn</p>
+        <p>Địa chỉ: 123 Đường Lớn, TP. Đà Lạt</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Dịch Vụ Taxi Minh Hoàng. Bảo lưu mọi quyền.
+    </footer>
+</body>
+</html>
